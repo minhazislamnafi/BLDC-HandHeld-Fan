@@ -35,24 +35,36 @@ https://www.printables.com/model/1848684-bldc-handheld-fan
 Print with PLA /PETG
 
 All default settings
+
 supports enabled
-supports for small overhangs disabled
+
+Supports for small overhangs disabled
 
 Infill 10-20%
 
 # Components needed
 
 Seeed Studio Xiao ESP32 C3	   x1	
+
 1104 4300kv motor	    x1	
+
 2-3S micro 8A ESC	     x1		
+
 Gemfan 3018 bi-blade	    x1
+
 2S 8A Li-ion 8.4V BMS	      x1	
+
 XT30 connector	      x1	
-3A 5V Buck module	        x1		
+
+3A 5V Buck module	        x1	
+
 M1.4*8 screw       x4
+
 18 AWG silicone wire    1ft
+
 30 AWG silicone wire    1ft
-## for cost breakdown checkout /bom.csv ##
+
+## for cost breakdown checkout [bom.csv](/bom.csv) ##
 
 
 # Wiring Diagram
