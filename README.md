@@ -5,3 +5,21 @@
 ![prop](https://img.shields.io/badge/Prop-3_inch-blue)
 ![in Volt](https://img.shields.io/badge/2¬3s-6A_65w-cyan)
 
+
+# SPECIFICATIONS
+
+Motor: 1104 4300kv 2-3s 
+
+Propeller: Gemfan 3024 1.5mm(3 inch)
+
+3D print material: PLA/PETG
+
+ESC: DL03 micro 2-3s 8A (from Aliexpress)
+
+Microcontroller: Xiao ESP32 C3 OR any micro size
+
+Voltage reg: Any cheap 5V buck converter
+
+Battery charging module: 2S(7.4v) 10A Li-ion BMS
+
+Battery: At least 3C 2000mah 18650 Li-ion
