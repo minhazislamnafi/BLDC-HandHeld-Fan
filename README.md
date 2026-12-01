@@ -6,6 +6,9 @@
 ![in Volt](https://img.shields.io/badge/2¬3s-6A_65w-cyan)
 
 
+<img width="2400" height="1800" alt="Handheld fan 0002-Photoroom" src="https://github.com/user-attachments/assets/35ace05b-dbfa-49ca-8fba-59e61706838a" />
+
+
 # SPECIFICATIONS
 
 Motor: 1104 4300kv 2-3s 
