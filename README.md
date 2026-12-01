@@ -27,6 +27,33 @@ Battery charging module: 2S(7.4v) 10A Li-ion BMS
 
 Battery: At least 3C 2000mah 18650 Li-ion
 
+# Printables link
+https://www.printables.com/model/1848684-bldc-handheld-fan
+
+# Print settings
+
+Print with PLA /PETG
+
+All default settings
+supports enabled
+supports for small overhangs disabled
+
+Infill 10-20%
+
+# Components needed
+
+Seeed Studio Xiao ESP32 C3	   x1	
+1104 4300kv motor	    x1	
+2-3S micro 8A ESC	     x1		
+Gemfan 3018 bi-blade	    x1
+2S 8A Li-ion 8.4V BMS	      x1	
+XT30 connector	      x1	
+3A 5V Buck module	        x1		
+M1.4*8 screw       x4
+18 AWG silicone wire    1ft
+30 AWG silicone wire    1ft
+## for cost breakdown checkout /bom.csv ##
+
 
 # Wiring Diagram
 <img width="2000" height="1414" alt="7 4v IN-Photoroom (1)" src="https://github.com/user-attachments/assets/38aa9f86-33d8-45ae-9b6c-2626e58bd92d" />
