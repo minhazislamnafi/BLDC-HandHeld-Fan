@@ -26,3 +26,7 @@ Voltage reg: Any cheap 5V buck converter
 Battery charging module: 2S(7.4v) 10A Li-ion BMS
 
 Battery: At least 3C 2000mah 18650 Li-ion
+
+
+# Wiring Diagram
+<img width="2000" height="1414" alt="7 4v IN-Photoroom (1)" src="https://github.com/user-attachments/assets/38aa9f86-33d8-45ae-9b6c-2626e58bd92d" />
