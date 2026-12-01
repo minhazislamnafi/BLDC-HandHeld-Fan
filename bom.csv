@@ -1,0 +1,14 @@
+Name,Qty,Footprint,Source,Unit Price
+,,,,
+Seeed Studio Xiao ESP32 C3,1,micro esp32,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html,7.50
+1104 4300kv motor,1,9mm mount,https://s.click.aliexpress.com/e/_c4sG0n0N,2.93
+2-3S micro 8A ESC,1,,https://s.click.aliexpress.com/e/_c2wFAPbf,1.85
+Gemfan 3018 bi-blade,1 pair,3 inch,https://s.click.aliexpress.com/e/_c34qvZlJ,1.875
+2S 8A Li-ion 8.4V BMS,1,,https://s.click.aliexpress.com/e/_c4SKymkd,3.88
+XT30 connector,1,xt30-F,https://www.aliexpress.com/item/1005003079741038.html?,0.65
+3A 5V Buck module,1,,https://s.click.aliexpress.com/e/_c3037QJb,0.85
+,,,,
+3D printing,5,,local vendor,2.00
+,,,,
+,,,,
+,,total cost,,Around($20)
