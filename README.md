@@ -72,7 +72,7 @@ M1.4*8 screw       x4
 
 # Building process
 
-1. 3D print all the 5 Pcs [enclosure](/CAD%20file) using PLA/PETG.
+1. 3D print all 5 Pcs [enclosure ](Encloser/CAD file) using PLA/PETG.
 
 2. Get all the components mentioned in [BOM](/bom.csv)
 
@@ -84,13 +84,13 @@ M1.4*8 screw       x4
 
 6. attach the xt30 wire and  2 push button &  Xiao C3.
 
-7. sucure everything with hot glue. 
+7. Secure everything with hot glue. 
 
 8. Solder the 3 motor phases to the mini ESC.
 
-9. solder the 2 push button to c3 also the esc signal wire, 5v to c3 and rest according to Wiring diagram.
+9. Solder the 2 push buttons to C3, also the ESC signal wire, 5v to C3, and the rest according to the wiring diagram.
     
-10. upload the code and enjoy your fan that screams more than blowing air :p
+10. Upload the code and enjoy your fan that screams more than blowing air :p
 
 # [Demo video](https://youtu.be/xNur0FGQGv8?si=455oWmzMYCL-L3BZ)
 
