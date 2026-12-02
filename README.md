@@ -69,3 +69,25 @@ M1.4*8 screw       x4
 
 # Wiring Diagram
 <img width="2000" height="1414" alt="7 4v IN-Photoroom (1)" src="https://github.com/user-attachments/assets/38aa9f86-33d8-45ae-9b6c-2626e58bd92d" />
+
+# Building process
+
+1. 3D print all the 5 Pcs [enclosure](/CAD%20file) using PLA/PETG.
+
+2. Get all the components mentioned in [BOM](/bom.csv)
+
+3. Mount the BLDC motor with 4 M1.4*6mm screw in the main housing
+
+4. Attach the bottom holder to the main mount with Super/CA glue.
+
+5. Route the motor wire.
+
+6. attach the xt30 wire and  2 push button &  Xiao C3.
+
+7. sucure everything with hot glue. 
+
+8. Solder the 3 motor phases to the mini ESC.
+
+9. solder the 2 push button to c3 also the esc signal wire, 5v to c3 and rest according to Wiring diagram.
+    
+10. upload the code and enjoy your fan that screams more than blowing air :p
