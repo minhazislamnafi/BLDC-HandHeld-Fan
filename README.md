@@ -91,3 +91,6 @@ M1.4*8 screw       x4
 9. solder the 2 push button to c3 also the esc signal wire, 5v to c3 and rest according to Wiring diagram.
     
 10. upload the code and enjoy your fan that screams more than blowing air :p
+
+# [Demo video](https://youtu.be/xNur0FGQGv8?si=455oWmzMYCL-L3BZ)
+
