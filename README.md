@@ -8,6 +8,7 @@
 
 <img width="2400" height="1800" alt="Handheld fan 0002-Photoroom" src="https://github.com/user-attachments/assets/35ace05b-dbfa-49ca-8fba-59e61706838a" />
 
+# [Onshape Source](https://cad.onshape.com/documents/d4bb3085eb1ea2b4767cae13/w/67c74543533ef0bd21ae5f3a/e/4f3254e6dfc14abaab325da2?renderMode=0&uiState=6b0e87c09773a501617feb55)
 
 # SPECIFICATIONS
 
